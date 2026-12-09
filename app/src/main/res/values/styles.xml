@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paso 3: tema institucional UTEQ (verde, dorado y gris suave), sin ActionBar. -->
+<resources>
+    <style name="Theme.RevistasUTEQ" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/uteq_verde</item>
+        <item name="colorSecondary">@color/uteq_dorado</item>
+        <item name="android:statusBarColor">@color/uteq_verde</item>
+        <item name="android:navigationBarColor">@color/fondo</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
